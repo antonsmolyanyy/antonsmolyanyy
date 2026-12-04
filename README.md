@@ -1,22 +1,35 @@
 # Anton Smolyanyy
+📍 About Me
 
-Hi, I’m currently a third year Data Science and Applied Math student at the **University of Utah**. 
+🎓 B.S. in Applied Mathematics, Minor in Artificial Intelligence | University of Utah (grad April '27)
 
-Summer of 2025 I interned in the SF Bay Area as a **DevRel Engineer** at [**Descope**](https://descope.com), an exciting startup with $88M in seed funding. I worked to enhance developer experiences in the Auth/CIAM space through sample apps, MCP integrations, technical blogs, and documentation.
+🚀 Co-Founder of Schola Nova | Sandbox Startup Incubator
 
-At the University of Utah, in addition to my classes I am working at the [Integrated Multi-Physics Lab](https://newell.mech.utah.edu/) under [Dr. Pania Newell](https://www.mech.utah.edu/directory/faculty/pania-newell/). There, I am participating in projects in the field of computational mechanics, building machine learning workflows with Python/TensorFlow, FEniCSx, and Gmsh. 
+💼 DevRel Engineering Intern @ Descope | Summers 2025 & 2026 in SF Bay Area
 
-When I'm not coding, you can find me on the speed climbing wall, preparing for my next competition as part of the US National Team. 
+✉️ Reach me at: antonsmo271@gmail.com, [LinkedIn](https://www.linkedin.com/in/anton-smolyanyy/)
 
----
 
-### 📍 About Me
 
-- 🎓 B.S. Applied Mathematics & AI, University of Utah (grad 2027)
-- 💼 Summer 2025 Internship: DevRel Engineer @ [Descope](https://descope.com)   
-- 🛠️ Interests: Cybersecurity, MCP and AI integrations, Machine Learning & Neural Networks, Data Driven Processes  
-- ✉️ Reach me at: [antonsmo271@gmail.com](mailto:antonsmo271@gmail.com)
+**Entrepreneurship | Schola Nova**
 
+I'm currently co-founding [Schola Nova](https://www.schola-nova.com/) through the Sandbox startup incubator. We are building an EdTech platform focused on redefining the educational experience for instructors and students in the age of generative AI. Our mission is to empower educators with tools like [Flipped](https://flipped.schola-nova.com/) to create more engaging, interactive, and personalized learning experiences.
+
+
+
+**Industry Experience | Descope**
+
+I spent the summers of 2025 and 2026 in the San Francisco Bay Area as a Developer Relations Engineer Intern at Descope, working on developer tools, sample applications, integrations, and technical documentation. My work focused on authentication and authorization technologies, including OAuth 2.0, OIDC, SAML, and MCP, with a particular emphasis on emerging agentic identity technologies such as XAA/EMA.
+
+
+
+**Outside of Tech**
+
+I'm a former competitive speed climber who represented the United States internationally and won the 2025 U.S. Collegiate National Championship. I'm now the President of the Table Tennis Club at the University of Utah, where I organize events, competitions, and opportunities for students to get involved in the sport.
+
+
+
+Always happy to connect with people interested in startups, software engineering, AI, and entrepreneurship!
 ---
 
 ### 🌐 Connect with Me
